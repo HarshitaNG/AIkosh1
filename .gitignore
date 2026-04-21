@@ -1,0 +1,85 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Environment & secrets (keep real tokens only locally; never commit live secrets)
+*.env.local
+AI_Kosh_Project/.env
+UI/.env
+
+# Legacy / local-only app (not published with this repo)
+UI_kosh/
+
+# Root documentation / assets not part of app publish
+/AIKoshBackendCodeStructure.docx
+/Frontend.docx
+/ai_kosh_team1_automl_plan.md
+/azure_guide_for_beginners.md
+/h2o_docker_ssh_explained.md
+/implementation_plan.md
+/local_implementation_plan.md
+/pipeline_steps_with_techstack.md
+/project_documentation.md
+/task_summary_for_manager.md
+
+# Runtime data
+*.db
+AI_Kosh_Project/shared_workspace/1_raw_uploads/
+AI_Kosh_Project/shared_workspace/2_processed_data/
+AI_Kosh_Project/shared_workspace/3_models/
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+
+# Images & Screenshots
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+Screenshot*
+
+# OS
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+
+# UI production build (versioned for static hosting; overrides dist/ + image ignores above)
+!UI/dist/
+!UI/dist/**
+!UI/dist/**/*.png
+!UI/dist/**/*.jpg
+!UI/dist/**/*.jpeg
+!UI/dist/**/*.gif
+!UI/dist/**/*.svg
+!UI/dist/**/*.bmp
+
+# UI source images (imports in TSX; overrides *.png etc. above)
+!UI/src/assets/
+!UI/src/assets/**
+!UI/src/assets/**/*.png
+!UI/src/assets/**/*.jpg
+!UI/src/assets/**/*.jpeg
+!UI/src/assets/**/*.gif
+!UI/src/assets/**/*.bmp
+!UI/src/assets/**/*.webp
